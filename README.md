@@ -3,7 +3,7 @@
 Aplikasi pembelajaran interaktif untuk materi **Divide and Conquer** dan **Decrease and Conquer**.
 
 ## Fitur
-- Beranda dan ringkasan materi.
+- Beranda, ringkasan materi, halaman Deskripsi aplikasi, dan halaman Why? yang menjelaskan alasan penggunaan kedua strategi.
 - Simulasi Merge Sort, MinMaks, dan gambaran proses Closest Pair.
 - Simulasi Algoritma Euclid (GCD), Binary Search, dan perpangkatan rekursif.
 - Kontrol Mulai/Jeda, Langkah berikutnya, Ulangi, dan kecepatan.
