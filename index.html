@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Algorithm Lab | Divide & Decrease</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">A</span><span>Algorithm<span class="brand-light">Lab</span><small>MCS101 · Pertemuan 12</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+  <nav id="nav">
+    <button class="nav-link active" data-page="home">Beranda</button>
+    <button class="nav-link" data-page="materi">Materi</button>
+    <button class="nav-link" data-page="divide">Divide & Conquer</button>
+    <button class="nav-link" data-page="decrease">Decrease & Conquer</button>
+    <button class="nav-link" data-page="compare">Komparasi</button>
+  </nav>
+</header>
+<main>
+<section class="page active" id="home">
+  <div class="hero">
+    <div class="eyebrow"><span></span> INTERACTIVE LEARNING MODULE · MCS101</div>
+    <h1>Memahami algoritma<br><em>melalui animasi.</em></h1>
+    <p class="hero-copy">Jelajahi cara algoritma memecah masalah besar menjadi langkah-langkah kecil melalui simulasi Divide and Conquer dan Decrease and Conquer.</p>
+    <div class="hero-actions"><button class="btn primary" data-go="divide">Mulai eksplorasi <b>↗</b></button><button class="btn secondary" data-go="materi">Pelajari konsep</button></div>
+    <div class="hero-art" aria-label="Ilustrasi pemecahan masalah"><div class="art-root">MASALAH</div><div class="art-lines"></div><div class="art-nodes"><span>SUB 1</span><span>SUB 2</span><span>SUB 3</span></div><div class="art-foot">DIVIDE → CONQUER → COMBINE</div></div>
+  </div>
+  <div class="section-head"><div><div class="eyebrow">LEARNING PATH</div><h2>Dua strategi, satu tujuan.</h2></div><p>Pilih pendekatan berdasarkan bagaimana masalah dapat direduksi dan diselesaikan.</p></div>
+  <div class="feature-grid">
+    <article class="feature-card"><div class="card-icon">⑂</div><div class="tag">STRATEGI 01</div><h3>Divide and Conquer</h3><p>Membagi masalah menjadi beberapa submasalah, menyelesaikannya secara rekursif, lalu menggabungkan hasilnya.</p><button class="text-link" data-go="divide">Lihat simulasi →</button></article>
+    <article class="feature-card"><div class="card-icon">↘</div><div class="tag">STRATEGI 02</div><h3>Decrease and Conquer</h3><p>Memperkecil masalah dan hanya memproses satu submasalah pada setiap langkah rekursi.</p><button class="text-link" data-go="decrease">Lihat simulasi →</button></article>
+  </div>
+  <div class="note-strip"><strong>Tujuan pembelajaran</strong><span>Kenali pola rekursi, ikuti proses algoritma, dan bandingkan karakteristik setiap strategi.</span></div>
+</section>
+
+<section class="page" id="materi">
+  <div class="page-heading"><div class="eyebrow">RINGKASAN KONSEP</div><h1>Materi pembelajaran</h1><p>Ikhtisar konsep berdasarkan materi Topics in Programming – Pertemuan 12.</p></div>
+  <div class="concept-grid">
+    <article class="concept-card"><div class="concept-number">01</div><h2>Divide and Conquer</h2><p>Strategi yang memecah instans berukuran n menjadi dua atau lebih upa-masalah yang mirip dengan masalah semula.</p><ol><li><b>Divide</b> — membagi masalah.</li><li><b>Conquer</b> — menyelesaikan tiap bagian secara rekursif.</li><li><b>Combine</b> — menggabungkan solusi.</li></ol><div class="mini-label">CONTOH</div><p>Merge Sort, Convex Hull, MinMaks, Closest Pair.</p></article>
+    <article class="concept-card"><div class="concept-number">02</div><h2>Decrease and Conquer</h2><p>Mereduksi persoalan menjadi lebih kecil, tetapi hanya memproses satu upa-masalah pada tiap langkah.</p><ol><li><b>Decrease</b> — mengurangi ukuran masalah.</li><li><b>Conquer</b> — memproses satu masalah yang lebih kecil.</li></ol><div class="mini-label">TIGA VARIAN</div><p>Decrease by a constant, constant factor, dan variable size.</p></article>
+  </div>
+  <h2 class="subheading">Tiga varian Decrease and Conquer</h2>
+  <div class="variant-grid">
+    <div class="variant"><span class="variant-icon">−1</span><h3>Decrease by a constant</h3><p>Ukuran instans berkurang dengan konstanta yang sama, umumnya satu.</p><small>Contoh: perpangkatan aⁿ = a × aⁿ⁻¹</small></div>
+    <div class="variant"><span class="variant-icon">½</span><h3>Decrease by a constant factor</h3><p>Ukuran instans berkurang berdasarkan faktor tetap setiap langkah.</p><small>Contoh: Binary Search (menjadi setengah)</small></div>
+    <div class="variant"><span class="variant-icon">↘</span><h3>Decrease by a variable size</h3><p>Ukuran instans berkurang dengan jumlah yang bervariasi.</p><small>Contoh: Algoritma Euclid (GCD)</small></div>
+  </div>
+  <div class="formula-card"><div><div class="mini-label">FORMULA ALGORITMA EUCLID</div><h3>gcd(m, n) = gcd(n, m mod n)</h3><p>Reduksi dilakukan berulang hingga sisa pembagian bernilai 0.</p></div><button class="btn primary" data-go="decrease">Coba simulasi GCD →</button></div>
+</section>
+
+<section class="page" id="divide">
+  <div class="page-heading"><div class="eyebrow">INTERACTIVE SIMULATION · 01</div><h1>Divide and Conquer</h1><p>Amati bagaimana sebuah masalah dibagi menjadi beberapa bagian, diselesaikan, lalu digabungkan kembali.</p></div>
+  <div class="tabs" id="divideTabs"><button class="tab active" data-demo="merge">Merge Sort</button><button class="tab" data-demo="minmax">Min & Maks</button><button class="tab" data-demo="closest">Closest Pair</button></div>
+  <div class="sim-layout"><div class="sim-main">
+    <div class="sim-title"><div><div class="mini-label" id="divide-kicker">PENGURUTAN DATA</div><h2 id="divide-title">Merge Sort</h2><p id="divide-desc">Membagi larik hingga satu elemen, lalu menggabungkannya dalam keadaan terurut.</p></div><span class="complexity" id="divide-complexity">O(n log n)</span></div>
+    <div class="visual-stage"><div class="stage-label" id="divide-stage-label">PROSES REKURSI</div><div id="divide-visual" class="visual-content"></div><div id="divide-explain" class="explain">Tekan Mulai untuk menjalankan simulasi.</div></div>
+    <div class="controls"><button class="btn primary" id="playDivide">▶ Mulai</button><button class="btn secondary" id="stepDivide">Langkah berikutnya</button><button class="btn ghost" id="resetDivide">↺ Ulangi</button><label class="speed">Kecepatan <select id="speedDivide"><option value="1600">Lambat</option><option value="900" selected>Normal</option><option value="400">Cepat</option></select></label></div>
+    <div class="progress-wrap"><div class="progress-track"><span id="divide-progress"></span></div><small id="divide-step-count">Langkah 0</small></div>
+  </div><aside class="sim-aside"><h3>Alur algoritma</h3><div class="flow-step active" id="flow-divide"><b>01</b><span><strong>Divide</strong><small>Membagi data menjadi bagian kecil.</small></span></div><div class="flow-step" id="flow-conquer"><b>02</b><span><strong>Conquer</strong><small>Menyelesaikan setiap bagian.</small></span></div><div class="flow-step" id="flow-combine"><b>03</b><span><strong>Combine</strong><small>Menggabungkan hasil.</small></span></div><div class="aside-tip"><b>💡 Ingat</b><p>Divide and Conquer memproses dua atau lebih upa-masalah dan membutuhkan proses combine.</p></div></aside></div>
+</section>
+
+<section class="page" id="decrease">
+  <div class="page-heading"><div class="eyebrow">INTERACTIVE SIMULATION · 02</div><h1>Decrease and Conquer</h1><p>Pilih salah satu varian, lalu amati bagaimana ukuran persoalan terus diperkecil.</p></div>
+  <div class="tabs" id="decreaseTabs"><button class="tab active" data-demo="euclid">Euclid · Variable</button><button class="tab" data-demo="binary">Binary Search · Factor</button><button class="tab" data-demo="power">Power · Constant</button></div>
+  <div class="sim-layout"><div class="sim-main">
+    <div class="sim-title"><div><div class="mini-label" id="decrease-kicker">DECREASE BY VARIABLE SIZE</div><h2 id="decrease-title">Algoritma Euclid</h2><p id="decrease-desc">Mencari FPB dengan mengganti pasangan bilangan menjadi (n, m mod n).</p></div><span class="complexity" id="decrease-complexity">GCD</span></div>
+    <div class="visual-stage"><div class="stage-label" id="decrease-stage-label">PROSES REDUKSI</div><div id="decrease-visual" class="visual-content"></div><div id="decrease-explain" class="explain">Tekan Mulai untuk melihat proses reduksi.</div></div>
+    <div class="controls"><button class="btn primary" id="playDecrease">▶ Mulai</button><button class="btn secondary" id="stepDecrease">Langkah berikutnya</button><button class="btn ghost" id="resetDecrease">↺ Ulangi</button><label class="speed">Kecepatan <select id="speedDecrease"><option value="1600">Lambat</option><option value="900" selected>Normal</option><option value="400">Cepat</option></select></label></div>
+    <div class="progress-wrap"><div class="progress-track"><span id="decrease-progress"></span></div><small id="decrease-step-count">Langkah 0</small></div>
+  </div><aside class="sim-aside"><h3>Konsep reduksi</h3><div class="flow-step active"><b>01</b><span><strong>Decrease</strong><small>Ukuran masalah diperkecil.</small></span></div><div class="flow-step"><b>02</b><span><strong>Conquer</strong><small>Satu submasalah diselesaikan.</small></span></div><div class="aside-tip"><b>💡 Ingat</b><p>Decrease and Conquer hanya memproses satu upa-masalah pada tiap level rekursi dan tidak memerlukan combine yang rumit.</p></div></aside></div>
+</section>
+
+<section class="page" id="compare">
+  <div class="page-heading"><div class="eyebrow">RANGKUMAN PERBANDINGAN</div><h1>Bandingkan strateginya</h1><p>Perbedaan pola penyelesaian menentukan strategi yang tepat untuk suatu persoalan.</p></div>
+  <div class="table-wrap"><table><thead><tr><th>Aspek</th><th>Divide and Conquer</th><th>Decrease and Conquer</th></tr></thead><tbody><tr><td>Jumlah submasalah</td><td>Dua atau lebih</td><td>Satu</td></tr><tr><td>Tahapan</td><td>Divide, Conquer, Combine</td><td>Decrease, Conquer</td></tr><tr><td>Rekursi</td><td>Memproses semua submasalah</td><td>Memproses satu submasalah</td></tr><tr><td>Combine</td><td>Diperlukan untuk menggabungkan hasil</td><td>Tidak ada combine yang rumit</td></tr><tr><td>Contoh</td><td>Merge Sort, Convex Hull, MinMaks, Closest Pair</td><td>Perpangkatan, Binary Search, Euclid</td></tr></tbody></table></div>
+  <div class="compare-bottom"><article><div class="mini-label">DIVIDE AND CONQUER</div><h2>Banyak bagian → satu solusi</h2><div class="compare-flow"><span>MASALAH</span><i>↓</i><div><span>SUB 1</span><span>SUB 2</span><span>SUB 3</span></div><i>↓</i><span>GABUNGKAN</span></div></article><article><div class="mini-label">DECREASE AND CONQUER</div><h2>Satu masalah → lebih kecil</h2><div class="compare-flow"><span>MASALAH n</span><i>↓</i><span>MASALAH n/2</span><i>↓</i><span>MASALAH KECIL</span></div></article></div>
+  <div class="note-strip"><strong>Kesimpulan</strong><span>Divide and Conquer cocok ketika beberapa submasalah perlu diselesaikan dan hasilnya digabungkan. Decrease and Conquer cocok ketika satu submasalah yang lebih kecil cukup untuk menyelesaikan persoalan.</span></div>
+</section>
+</main>
+<footer><span>AlgorithmLab · MCS101</span><span>Topics in Programming · Pertemuan 12</span></footer>
+<script src="script.js"></script>
+</body></html>
